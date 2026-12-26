@@ -6,9 +6,9 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Funtastea">
 <meta name="theme-color" content="#f3e3c1">
-<link rel="icon" href="icon-192.png?v=3" type="image/png">
-<link rel="apple-touch-icon" href="icon-180.png?v=3">
-<link rel="manifest" href="manifest.webmanifest?v=3">
+<link rel="icon" href="icon-192.png?v=4" type="image/png">
+<link rel="apple-touch-icon" href="icon-180.png?v=4">
+<link rel="manifest" href="manifest.webmanifest?v=4">
 <title>Funtastea</title>
 <meta name="claude:search" content="A personal tea collection app and illustrated tea glossary made to look like layered cut paper. A person adds and filters teas, gets one Daily Tea suggestion, runs a brew timer with an infusion counter, and reads picture pages on teaware, ceremonies and tea craft. Also a tea journal, tea tracker or steeping timer. Data stays in the browser.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1138,10 +1138,12 @@ const NAV = [ // one family: every icon fills the same 42-unit square, stands st
   ['collection', 'My Teas', '#collection', () => { // the top of a tea bush: leaves step up the stem, low left, middle right, young one on top, with the bud beside it
     // each leaf: base, one edge out to the tip, the other edge back, and the fold between them; the half past the fold is a second, darker paper
     const lf = (b, out, back, fold, c, d) => S(`M${b}${out}${back}Z`, c, 1.3) + S(`M${b}${fold}${back}Z`, d, 0);
-    return S('M-2.900 21L-2.700 3L-4.400 -5.500L-2.400 -6L-.5 2L-.3 20.900Z', '#4f8f46', .9) + S('M-3.200 -4C-3.600 -7 -2.400 -9.400 -.2 -11.600C0 -8.600 -.5 -6 -1.700 -3.600Z', '#2f6b4a', .7)
+    return G(0, 2.2, 1.07, 0, S('M-3.200 -4C-3.600 -7 -2.400 -9.400 -.2 -11.600C0 -8.600 -.5 -6 -1.700 -3.600Z', '#2f6b4a', .7)
       + lf('-3.300 -5.300', 'C-.8 -9 -1.200 -12.500 -3.600 -15.500C-6.400 -19 -9.600 -20.400 -13.800 -20.800', 'C-12 -18.600 -11.500 -16.300 -9.900 -13.600C-7.900 -10.300 -6.400 -7 -3.300 -5.300', 'C-4 -11 -8 -16.800 -13.800 -20.800', '#b9da62', '#8cbf4b')
       + lf('-.7 1.200', 'C-1.800 -3.500 1.800 -8.400 6.500 -11.300C11.500 -14 15.800 -12.700 21.600 -11.500', 'C19.200 -10.600 18.800 -9.200 17.300 -7.600C13 -2.700 6.500 -.4 -.7 1.200', 'C4 -4 11 -8.800 21.600 -11.500', '#74bd62', '#3f8a52')
-      + lf('-2.700 9.200', 'C-.5 5.500 -.8 1.800 -3.300 -1C-6.500 -4.800 -11 -6.700 -14.600 -5.900C-17.200 -5.100 -18.800 -4.300 -21.600 -4.100', 'C-18.500 -2.600 -17.600 -1.100 -15.800 1.200C-12.600 5.300 -8 7.500 -2.700 9.200', 'C-6 2.500 -12 -2 -21.600 -4.100', '#5aa564', '#2f6b4a'); }],
+      + lf('-2.700 9.200', 'C-.5 5.500 -.8 1.800 -3.300 -1C-6.500 -4.800 -11 -6.700 -14.600 -5.900C-17.200 -5.100 -18.800 -4.300 -21.600 -4.100', 'C-18.500 -2.600 -17.600 -1.100 -15.800 1.200C-12.600 5.300 -8 7.500 -2.700 9.200', 'C-6 2.500 -12 -2 -21.600 -4.100', '#5aa564', '#2f6b4a')
+      // the stem goes on last, in one piece: its side branches run into the folds and hold the leaves
+      + S('M-3 16.500L-2.900 13.400C-3.400 11 -5 8.400 -7.600 5.600C-4.600 7 -3 8.200 -2.500 9.400L-2.500 4C-2.700 .5 -3.300 -3 -4.200 -5.600L-5.600 -10.200C-4 -8.200 -2.900 -6.600 -2.400 -5C-1.700 -2.500 -1.300 -.4 -1.100 1.600C0 -.6 2 -2.700 5 -4.700C3.200 -2.400 1.200 .8 -.1 4.200L-.2 16.300Z', '#4f8f46', .8)); }],
   ['timer', 'Timer', '#timer', () => Pg([[-5, -21, 1], [5, -21, 1], [5, -10, 1], [-5, -10, 1]], '#2b4f74', .5, .2) + Pg([[10, -14, 1], [15, -18, 1], [19, -13, 1], [14, -9, 1]], '#2b4f74', .5, .2) + E(0, 3.5, 17.5, 17, '#4b8ab5', .8, .012) + E(0, 3.5, 11.8, 11.5, '#fbf1da', .4, .012) + S('M0 3.500L0 -8A11.500 11.500 0 0 1 10 9.300Z', '#f3cf72', 0) + S('M-1.500 5.500L-1.300 -5L1.300 -5L1.500 5.500Z', '#2b4f74', 0) + E(0, 3.8, 2.3, 2.3, '#2b4f74', 0)],
   ['learn', 'Tea Book', '#learn', () => G(0, -.5, .9, 7, bookArt())],
   ['ask', 'Ask', '#ask', () => [[-5, 4, 17], [14, -13, 8.5], [14.5, 14, 6.5]].map(([x, y, q]) => { const a = q * .27, w = q * .96; // sparkles, each folded down the middle
